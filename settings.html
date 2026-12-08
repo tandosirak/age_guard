@@ -1,0 +1,24 @@
+<div class="ag-settings">
+  <p class="ag-desc">
+    계정마다 생년월일을 넣어 두면 만 나이에 맞춰 볼 수 있는 책 등급이 자동으로 바뀌어요.
+    만 15세 미만은 전체이용가, 만 15~18세는 15세 이용가, 만 19세 이상은 18세까지 볼 수 있어요.
+    만 19세 미만 계정은 성인 보관함도 꺼져요. 관리자 계정은 바꾸지 않아요.
+    바뀐 등급은 그 계정이 다음에 로그인할 때부터 적용돼요.
+  </p>
+  <div class="ag-users" data-role="ag-users">계정 목록을 불러오는 중...</div>
+
+  <div class="ag-field">
+    <label><input type="checkbox" name="tag_books"> 경로에 성인 표시가 있는 책을 18세로 표시</label>
+  </div>
+  <div class="ag-field">
+    <label for="ag-kw">성인 표시로 볼 경로 단어 (쉼표로 구분)</label>
+    <input id="ag-kw" type="text" name="adult_keywords" placeholder="/성인/,19금,(성인),[성인]">
+  </div>
+
+  <div class="ag-actions">
+    <button type="button" class="ag-btn" data-role="ag-apply">지금 적용</button>
+    <button type="button" class="ag-btn ag-btn-ghost" data-role="ag-undo">책 등급 표시 되돌리기</button>
+  </div>
+  <div class="ag-status" data-role="ag-status"></div>
+  <small class="ag-hint">생년월일을 바꾼 뒤에는 먼저 아래 "설정 저장"을 누르고 "지금 적용"을 누르세요.</small>
+</div>

@@ -1,0 +1,18 @@
+.ag-settings { display: flex; flex-direction: column; gap: 0.8rem; }
+.ag-desc { margin: 0; font-size: 0.82rem; color: var(--app-text-muted); line-height: 1.5; }
+.ag-users { display: flex; flex-direction: column; gap: 0.4rem; }
+.ag-user { display: grid; grid-template-columns: minmax(90px, 1fr) auto auto; gap: 0.2rem 0.6rem; align-items: center;
+  padding: 0.45rem 0.5rem; border: 1px solid var(--app-border-light); border-radius: 6px; max-width: 560px; }
+.ag-user small { color: var(--app-text-muted); font-size: 0.75rem; }
+.ag-user small:last-child { grid-column: 1 / -1; }
+.ag-name { font-weight: 600; color: var(--app-text-primary); }
+.ag-user input, .ag-field input[type="text"] { background: var(--app-input-bg); border: 1px solid var(--app-border);
+  color: var(--app-text-primary); padding: 0.4rem 0.6rem; border-radius: 6px; }
+.ag-field { display: flex; flex-direction: column; gap: 0.3rem; max-width: 560px; font-size: 0.85rem; color: var(--app-text-primary); }
+.ag-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.ag-btn { background: var(--app-accent); color: #fff; border: none; padding: 0.5rem 0.9rem; border-radius: 6px; cursor: pointer; font-weight: 600; }
+.ag-btn:hover { background: var(--app-accent-hover); }
+.ag-btn-ghost { background: transparent; color: var(--app-text-primary); border: 1px solid var(--app-border); }
+.ag-btn:disabled { opacity: 0.6; }
+.ag-status { font-size: 0.8rem; color: var(--app-text-secondary); }
+.ag-hint { font-size: 0.75rem; color: var(--app-text-muted); }
